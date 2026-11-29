@@ -41,8 +41,10 @@ ROOT_PATH: Path = Path.cwd()
 DATA_PATH: Path = ROOT_PATH / "data"
 RAW_PATH: Path = DATA_PATH / "raw"
 PROCESSED_PATH: Path = DATA_PATH / "processed"
+DOC_PATH: Path = ROOT_PATH / "docs"
+IMAGE_PATH: Path = DOC_PATH / "images"
 
 # TODO: In your custom app, change the output file names from case_
 # to something that represents YOUR custom project.
-RAW_HTML_PATH: Path = RAW_PATH / "case_raw.html"
-PROCESSED_CSV_PATH: Path = PROCESSED_PATH / "case_processed.csv"
+RAW_HTML_PATH: Path = RAW_PATH / "phase4_raw.html"
+PROCESSED_CSV_PATH: Path = PROCESSED_PATH / "phase4_processed.csv"

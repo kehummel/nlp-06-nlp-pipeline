@@ -127,3 +127,19 @@ additional approaches to language understanding.
 - [NLP Evolution](nlp-evolution.md)
 - [Professional Python Guide](https://denisecase.github.io/pro-analytics-02/)
 - [Professional Python Project Explainer](https://pup-pack.github.io/professional-python-project-explainer/)
+
+# Part D2: Technical Modification.
+
+For my technical modification I decided to keep it very simple. I just change the number of top tokens displayed, changing it from the top 20 to the top 10 tokens. I chose to narrow it down to 10 because the 10th most frequent token had a frequency of 1, so all of the other tokens had a frequency of 1 as well. Meaning all of the other words in the abstract had the same frequency and we could accurately capture the words with the highest frequency by just displaying the top 10.
+
+Additionally, I changed the names of the bar graph and word cloud produced as that is something that I will need to make sure that I do for the custom application. When I did this, I noted that they were put into the data/processed folder. Normally images are in the docs/images folder, so I started to look at how to send them to the correct folder. At first I over complicated the process because I thought that stage 4 was where the csvs were created as well, so I was worried about changing the file path because I wanted to make sure those paths didn't change. After I did a bunch of work, I realized that the csvs are created in stage 5, so I could just change the output_dir location and that fixed the problem.
+
+Top 10 Tokens
+
+![Top 10 tokens](images/phase4_top_tokens.png)
+
+Bar Graph and Word Cloud in the Correct Folder
+
+![Corrected location of pngs](images/folders.png)
+
+# Part D3: Custom Application
