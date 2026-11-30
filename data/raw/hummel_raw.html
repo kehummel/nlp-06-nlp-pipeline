@@ -1,0 +1,756 @@
+
+
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+
+<head>
+	<meta charset="UTF-8">
+<script>
+var gform;gform||(document.addEventListener("gform_main_scripts_loaded",function(){gform.scriptsLoaded=!0}),document.addEventListener("gform/theme/scripts_loaded",function(){gform.themeScriptsLoaded=!0}),window.addEventListener("DOMContentLoaded",function(){gform.domLoaded=!0}),gform={domLoaded:!1,scriptsLoaded:!1,themeScriptsLoaded:!1,isFormEditor:()=>"function"==typeof InitializeEditor,callIfLoaded:function(o){return!(!gform.domLoaded||!gform.scriptsLoaded||!gform.themeScriptsLoaded&&!gform.isFormEditor()||(gform.isFormEditor()&&console.warn("The use of gform.initializeOnLoaded() is deprecated in the form editor context and will be removed in Gravity Forms 3.1."),o(),0))},initializeOnLoaded:function(o){gform.callIfLoaded(o)||(document.addEventListener("gform_main_scripts_loaded",()=>{gform.scriptsLoaded=!0,gform.callIfLoaded(o)}),document.addEventListener("gform/theme/scripts_loaded",()=>{gform.themeScriptsLoaded=!0,gform.callIfLoaded(o)}),window.addEventListener("DOMContentLoaded",()=>{gform.domLoaded=!0,gform.callIfLoaded(o)}))},hooks:{action:{},filter:{}},addAction:function(o,r,e,t){gform.addHook("action",o,r,e,t)},addFilter:function(o,r,e,t){gform.addHook("filter",o,r,e,t)},doAction:function(o){gform.doHook("action",o,arguments)},applyFilters:function(o){return gform.doHook("filter",o,arguments)},removeAction:function(o,r){gform.removeHook("action",o,r)},removeFilter:function(o,r,e){gform.removeHook("filter",o,r,e)},addHook:function(o,r,e,t,n){null==gform.hooks[o][r]&&(gform.hooks[o][r]=[]);var d=gform.hooks[o][r];null==n&&(n=r+"_"+d.length),gform.hooks[o][r].push({tag:n,callable:e,priority:t=null==t?10:t})},doHook:function(r,o,e){var t;if(e=Array.prototype.slice.call(e,1),null!=gform.hooks[r][o]&&((o=gform.hooks[r][o]).sort(function(o,r){return o.priority-r.priority}),o.forEach(function(o){"function"!=typeof(t=o.callable)&&(t=window[t]),"action"==r?t.apply(null,e):e[0]=t.apply(null,e)})),"filter"==r)return e[0]},removeHook:function(o,r,t,n){var e;null!=gform.hooks[o][r]&&(e=(e=gform.hooks[o][r]).filter(function(o,r,e){return!!(null!=n&&n!=o.tag||null!=t&&t!=o.priority)}),gform.hooks[o][r]=e)}});
+</script>
+
+	<meta name="title" content="North Sea | Ecomare Texel">
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<meta name="msvalidate.01" content="377EA5964F7E836DE401B7D4E9D8B163" />
+	<title>North Sea | Ecomare Texel</title>
+	<link rel="stylesheet" href="https://www.ecomare.nl/wp-content/themes/raadhuis/dist/styles/vendor.css?v=1750164681" type="text/css">
+	<link rel="stylesheet" href="https://www.ecomare.nl/wp-content/themes/raadhuis/dist/styles/main.css?v=1784211518" type="text/css">
+	<link href="https://fonts.googleapis.com/css?family=Raleway:400,400i,600,700,800%7COpen+Sans:700" rel="stylesheet">
+	<link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+
+	<!-- Place favicon.ico and apple-touch-icon.png in the root directory -->
+	<link rel="apple-touch-icon" sizes="180x180" href="https://www.ecomare.nl/wp-content/themes/raadhuis/dist/apple-touch-icon.png">
+	<link rel="icon" type="image/png" sizes="32x32" href="https://www.ecomare.nl/wp-content/themes/raadhuis/dist/favicon-32x32.png">
+	<link rel="icon" type="image/png" sizes="16x16" href="https://www.ecomare.nl/wp-content/themes/raadhuis/dist/favicon-16x16.png">
+	<link rel="manifest" href="https://www.ecomare.nl/wp-content/themes/raadhuis/dist/site.webmanifest">
+	<link rel="mask-icon" href="https://www.ecomare.nl/wp-content/themes/raadhuis/dist/safari-pinned-tab.svg" color="#5bbad5">
+	<link rel="shortcut icon" href="https://www.ecomare.nl/wp-content/themes/raadhuis/dist/favicon.ico">
+	<meta name="msapplication-TileColor" content="#2d89ef">
+	<meta name="msapplication-config" content="https://www.ecomare.nl/wp-content/themes/raadhuis/dist/browserconfig.xml">
+	<meta name="theme-color" content="#ffffff">
+	<!-- <script id="Cookiebot" src="https://consent.cookiebot.com/uc.js" data-cbid="3a86a37c-6147-4297-9d3a-88fc99756065" data-blockingmode="auto" type="text/javascript"></script> -->
+	<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+<link rel="alternate" hreflang="nl" href="https://www.ecomare.nl/verdiep/leesvoer/noordzee/" />
+<link rel="alternate" hreflang="en" href="https://www.ecomare.nl/en/in-depth/reading-material/north-sea/" />
+<link rel="alternate" hreflang="de" href="https://www.ecomare.nl/de/vertiefen/lesefutter/nordsee/" />
+<link rel="alternate" hreflang="x-default" href="https://www.ecomare.nl/verdiep/leesvoer/noordzee/" />
+<meta name="dlm-version" content="5.3.10">
+	<!-- This site is optimized with the Yoast SEO plugin v28.9 - https://yoast.com/product/yoast-seo-wordpress/ -->
+	<meta name="description" content="The North Sea, which borders six countries, is a rich nature area, but also very important for the fisheries, shipping and the energy sector." />
+	<meta property="og:locale" content="en_US" />
+	<meta property="og:type" content="article" />
+	<meta property="og:description" content="The North Sea, which borders six countries, is a rich nature area, but also very important for the fisheries, shipping and the energy sector." />
+	<meta property="og:site_name" content="Ecomare" />
+	<meta property="article:publisher" content="https://www.facebook.com/beheerder.ecomaretexel/" />
+	<meta property="og:image" content="https://www.ecomare.nl/wp-content/uploads/2019/05/strand-54-sw.jpg" />
+	<meta property="og:image:width" content="840" />
+	<meta property="og:image:height" content="525" />
+	<meta property="og:image:type" content="image/jpeg" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:site" content="@ecomaretexel" />
+	<meta name="twitter:label1" content="Est. reading time" />
+	<meta name="twitter:data1" content="2 minutes" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https:\/\/schema.org","@graph":[{"@type":"WebPage","@id":"https:\/\/www.ecomare.nl\/en\/in-depth\/reading-material\/north-sea\/","url":"https:\/\/www.ecomare.nl\/en\/in-depth\/reading-material\/north-sea\/","name":"North Sea - Ecomare","isPartOf":{"@id":"https:\/\/www.ecomare.nl\/#website"},"primaryImageOfPage":{"@id":"https:\/\/www.ecomare.nl\/en\/in-depth\/reading-material\/north-sea\/#primaryimage"},"image":{"@id":"https:\/\/www.ecomare.nl\/en\/in-depth\/reading-material\/north-sea\/#primaryimage"},"thumbnailUrl":"https:\/\/www.ecomare.nl\/wp-content\/uploads\/2019\/05\/strand-54-sw.jpg","datePublished":"2019-05-20T10:10:24+00:00","description":"The North Sea, which borders six countries, is a rich nature area, but also very important for the fisheries, shipping and the energy sector.","breadcrumb":{"@id":"https:\/\/www.ecomare.nl\/en\/in-depth\/reading-material\/north-sea\/#breadcrumb"},"inLanguage":"en-US","potentialAction":[{"@type":"ReadAction","target":["https:\/\/www.ecomare.nl\/en\/in-depth\/reading-material\/north-sea\/"]}]},{"@type":"ImageObject","inLanguage":"en-US","@id":"https:\/\/www.ecomare.nl\/en\/in-depth\/reading-material\/north-sea\/#primaryimage","url":"https:\/\/www.ecomare.nl\/wp-content\/uploads\/2019\/05\/strand-54-sw.jpg","contentUrl":"https:\/\/www.ecomare.nl\/wp-content\/uploads\/2019\/05\/strand-54-sw.jpg","width":840,"height":525,"caption":"Noordzee vanaf het strand"},{"@type":"BreadcrumbList","@id":"https:\/\/www.ecomare.nl\/en\/in-depth\/reading-material\/north-sea\/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https:\/\/www.ecomare.nl\/en\/"},{"@type":"ListItem","position":2,"name":"North Sea"}]},{"@type":"WebSite","@id":"https:\/\/www.ecomare.nl\/#website","url":"https:\/\/www.ecomare.nl\/","name":"Ecomare","description":"","potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https:\/\/www.ecomare.nl\/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"en-US"}]}</script>
+	<!-- / Yoast SEO plugin. -->
+
+
+<link rel='dns-prefetch' href='//www.ecomare.nl' />
+<link rel='dns-prefetch' href='//cdn-eu.readspeaker.com' />
+<link rel='dns-prefetch' href='//www.google.com' />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://www.ecomare.nl/en/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.ecomare.nl%2Fen%2Fin-depth%2Freading-material%2Fnorth-sea%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://www.ecomare.nl/en/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.ecomare.nl%2Fen%2Fin-depth%2Freading-material%2Fnorth-sea%2F&#038;format=xml" />
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{word-wrap:normal!important;border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+
+/*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+</style>
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+
+<link rel='stylesheet' id='raadhuis-google-places-api-css' href='https://www.ecomare.nl/wp-content/plugins/raadhuis-google-places-api/public/dist/css/public.css?ver=1.2.8' media='all' />
+<link rel='stylesheet' id='raadhuis-tools-public-css' href='https://www.ecomare.nl/wp-content/plugins/raadhuis-tools/public/dist/css/public.css?ver=2.5.7' media='all' />
+<link rel='stylesheet' id='wpml-legacy-horizontal-list-0-css' href='https://www.ecomare.nl/wp-content/plugins/sitepress-multilingual-cms/templates/language-switchers/legacy-list-horizontal/style.min.css?ver=520000' media='all' />
+<link rel='stylesheet' id='dlm-frontend-css' href='https://www.ecomare.nl/wp-content/plugins/download-monitor/assets/css/frontend-tailwind.min.css?ver=5.3.10' media='all' />
+<script id="jquery-core-js" src="https://www.ecomare.nl/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
+<script id="jquery-migrate-js" src="https://www.ecomare.nl/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1"></script>
+<script id="jquery-js-after">
+jQuery(document).ready(function(){
+
+               $('.checkstart').on('hide.datepicker', function (ev) {
+
+                var jsDate = $(this).datepicker('getDate');
+                if (jsDate !== null) { // if any date selected in datepicker
+                    jsDate instanceof Date; // -> true
+                    var day = jsDate.getDate();
+                    var month = jsDate.getMonth()+1;
+                    var year = jsDate.getFullYear();
+                }
+                $('#startunix').val(day+'-'+month+'-'+year);
+               });
+
+               $('.checkend').on('hide.datepicker', function (ev) {
+                    var jsDate = $(this).datepicker('getDate');
+                    if (jsDate !== null) { // if any date selected in datepicker
+                        jsDate instanceof Date; // -> true
+                        var day = jsDate.getDate();
+                        var month = jsDate.getMonth()+1;
+                        var year = jsDate.getFullYear();
+                    }
+                    $('#endunix').val(day+'-'+month+'-'+year);
+               });
+
+           });
+
+
+//# sourceURL=jquery-js-after
+</script>
+<script id="raadhuis-google-places-api-js" src="https://www.ecomare.nl/wp-content/plugins/raadhuis-google-places-api/public/dist/js/public.js?ver=1.2.8"></script>
+<script id="raadhuis-tools-public-js" src="https://www.ecomare.nl/wp-content/plugins/raadhuis-tools/public/dist/js/public.js?ver=2.5.7"></script>
+<script id="gforms-script-js" src="https://www.ecomare.nl/wp-content/themes/raadhuis/includes/gforms-script.js?ver=b2d64b3e8116a6b59a5e8ad85bec96f7"></script>
+<script id="vendor-js" src="https://www.ecomare.nl/wp-content/themes/raadhuis/dist/scripts/vendor.js?ver=b2d64b3e8116a6b59a5e8ad85bec96f7"></script>
+<script id="modernizr-js" src="https://www.ecomare.nl/wp-content/themes/raadhuis/dist/scripts/vendor/modernizr.js?ver=b2d64b3e8116a6b59a5e8ad85bec96f7"></script>
+<script id="main-js" src="https://www.ecomare.nl/wp-content/themes/raadhuis/dist/scripts/main.js?ver=b2d64b3e8116a6b59a5e8ad85bec96f7"></script>
+<link rel="https://api.w.org/" href="https://www.ecomare.nl/en/wp-json/" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://www.ecomare.nl/xmlrpc.php?rsd" />
+
+<link rel='shortlink' href='https://www.ecomare.nl/en/?p=10287' />
+<meta name="generator" content="WPML ver:5.2.0 stt:37,1,3;" />
+	<!-- Server Side Tracking by Taggrs.io -->
+	<script>
+		(function (w, d, s, l, i) {
+			w[l] = w[l] || [];
+			w[l].push({
+				'gtm.start': new Date().getTime(),
+				event: 'gtm.js'
+			});
+
+			var f = d.getElementsByTagName(s)[0],
+				j = d.createElement(s),
+				dl = l !== 'dataLayer' ? '&l=' + l : '';
+
+			j.async = true;
+			j.src = 'https://sst.ecomare.nl/lx1izk3rbt.js?tg=' + i + dl;
+			f.parentNode.insertBefore(j, f);
+		})(window, document, 'script', 'dataLayer', 'P2C5DW4');
+	</script>
+	<!-- End Server Side Tracking by Taggrs.io -->
+<link rel='stylesheet' id='my_styles_css-css' href='https://www.ecomare.nl/wp-content/plugins/gf-iban-validator/assets/css/iban-translate.css?ver=1.2.5' media='all' />
+
+</head>
+
+<body class="encyclopedie-detail">
+
+	<!-- Server Side Tracking by Taggrs.io (noscript) -->
+	<noscript>
+		<iframe src="https://sst.ecomare.nl/lx1izk3rbt.html?tg=P2C5DW4" height="0" width="0" style="display:none;visibility:hidden">
+		</iframe>
+	</noscript>
+	<!-- End Server Side Tracking by Taggrs.io (noscript) -->
+
+	<!--[if lt IE 10]>
+	<p class="browsehappy">You are using an <strong>outdated</strong> browser. Please <a href="http://browsehappy.com/">upgrade
+	  your browser</a> to improve your experience.</p>
+	<![endif]-->
+
+
+
+	<header class="header relative" >
+		<div class="menus">
+			<div class="row">
+				<div class="large-16 xlarge-11 xlarge-offset-5 columns">
+
+					<nav class="top-menu">
+						<ul class="languages">
+																																																		<li>
+											<a href="https://www.ecomare.nl/de/vertiefen/lesefutter/nordsee/" class="de" >
+												<img src="https://www.ecomare.nl/wp-content/themes/raadhuis/dist/images/icon_de.svg" alt="Deutsch">
+											</a>
+										</li>
+																																																																							<li>
+											<a href="https://www.ecomare.nl/verdiep/leesvoer/noordzee/" class="nl" >
+												<img src="https://www.ecomare.nl/wp-content/themes/raadhuis/dist/images/icon_nl.svg" alt="Nederlands">
+											</a>
+										</li>
+																									<li>
+									<div id="readspeaker_button1" class="rs_skip rsbtn rs_preserve">
+										<a rel="nofollow" class="rsbtn_play view-link" accesskey="L" title="Laat de tekst voorlezen met ReadSpeaker webReader" href="https://app-eu.readspeaker.com/cgi-bin/rsent?customerid=15135&amp;lang=en_uk&amp;readid=readcontent&amp;url=https://www.ecomare.nl/en/in-depth/reading-material/north-sea/">
+											Lees voor<span class="icon icon-text"></span>
+										</a>
+									</div>
+								</li>
+													</ul>
+						<ul class="menu-items">
+																															<li><a href="https://www.ecomare.nl/en/visit-ecomare-on-texel/guided-tours-ecomare/">Guided tours</a></li>
+																	<li><a href="https://www.ecomare.nl/en/visit-ecomare-on-texel/programs-for-schools/">Schools</a></li>
+																	<li><a href="https://www.ecomare.nl/en/contact/">Contact</a></li>
+																					</ul>
+					</nav>
+					<div class="search-bar">
+						<form id="searchform" class="search-form" role="search" method="GET" action="https://www.ecomare.nl/en/">
+							<input id="search" class="search-input" type="text" name="s" placeholder="What do you want to know?">
+							<input id="search-button" class="search-button" type="submit" value="">
+						</form>
+					</div>
+				</div>
+			</div>
+			<div class="row">
+				<div class="large-16 xlarge-5 columns">
+					<div class="logo">
+						<a href="https://www.ecomare.nl/en/"><img src="https://www.ecomare.nl/wp-content/themes/raadhuis/dist/images/logo_ecomare_2020.svg" alt="Logo Ecomare"></a>
+					</div>
+				</div>
+				<div class="large-16 xlarge-11 columns">
+					<nav class="main-menu">
+						<ul>
+																															<li><a href="https://www.ecomare.nl/en/visit-ecomare-on-texel/">Visit</a></li>
+																	<li><a href="https://www.ecomare.nl/en/discover-ecomare-on-texel/">Discover</a></li>
+																	<li><a href="https://www.ecomare.nl/en/immerse/">Immerse</a></li>
+																	<li><a href="https://www.ecomare.nl/en/support-ecomare/">Support us</a></li>
+																					</ul>
+						<a href="https://www.ecomare.nl/en/visit-ecomare-on-texel/buy-your-tickets/" class="button orange tickets">Tickets</a>
+													<a href="https://www.ecomare.nl/en/porpoise-or-seal-needing-help/" class="button lightblue-bg nood">Animal in need</a>
+											</nav>
+				</div>
+			</div>
+		</div>
+
+<div class="menus sticky-menu">
+    <div class="row">
+        <div class="large-5 xlarge-2 columns">
+            <div class="logo">
+                <a href="https://www.ecomare.nl/en/"><img src="https://www.ecomare.nl/wp-content/themes/raadhuis/dist/images/logo_ecomare_2020.svg" alt="Logo Ecomare" width="" height=""></a>
+            </div>
+        </div>
+        <div class="large-1 xlarge-2 columns">
+            <nav class="top-menu">
+                <ul class="languages">
+                                                                                                                                                        <li>
+                                    <a href="https://www.ecomare.nl/de/vertiefen/lesefutter/nordsee/" class="de" >
+                                        <img src="https://www.ecomare.nl/wp-content/themes/raadhuis/dist/images/icon_de.svg" alt="Deutsch">
+                                    </a>
+                                </li>
+                                                                                                                                                                                                                            <li>
+                                    <a href="https://www.ecomare.nl/verdiep/leesvoer/noordzee/" class="nl" >
+                                        <img src="https://www.ecomare.nl/wp-content/themes/raadhuis/dist/images/icon_nl.svg" alt="Nederlands">
+                                    </a>
+                                </li>
+                                                                                        </ul>
+            </nav>
+        </div>
+        <div class="large-10 xlarge-11 columns">
+            <nav class="main-menu">
+                <ul>
+                                                                                            <li><a href="https://www.ecomare.nl/en/visit-ecomare-on-texel/">Visit</a></li>
+                                                    <li><a href="https://www.ecomare.nl/en/discover-ecomare-on-texel/">Discover</a></li>
+                                                    <li><a href="https://www.ecomare.nl/en/immerse/">Immerse</a></li>
+                                                    <li><a href="https://www.ecomare.nl/en/support-ecomare/">Support us</a></li>
+                                                            </ul>
+
+                                    <a href="https://www.ecomare.nl/en/?page_id=2931" class="button orange tickets">Tickets</a>
+                            </nav>
+        </div>
+    </div>
+</div>		<nav class="mobile-topbar">
+			<a href="#" class="menu-button"><i class="fa fa-bars"></i></a>
+			<ul>
+				<li><a href="tel:0031222317741"><i class="fa fa-phone"></i></a></li>
+				<li>
+					<a href="#" class="mobile-search"><i class="fa fa-search"></i></a>
+					<div class="search-bar mobile">
+						<form id="searchform-mobile" class="search-form" role="search" method="GET" action="https://www.ecomare.nl/en/">
+							<input id="search-mobile" class="search-input" type="text" name="s" placeholder="What do you want to know?">
+							<input id="search-button-mobile" class="search-button" type="submit" value="">
+						</form>
+					</div>
+				</li>
+			</ul>
+			<ul class="languages">
+																												<li>
+								<a href="https://www.ecomare.nl/de/vertiefen/lesefutter/nordsee/" class="de" >
+									<img src="https://www.ecomare.nl/wp-content/themes/raadhuis/dist/images/icon_de.svg" alt="Deutsch">
+								</a>
+							</li>
+																																															<li>
+								<a href="https://www.ecomare.nl/verdiep/leesvoer/noordzee/" class="nl" >
+									<img src="https://www.ecomare.nl/wp-content/themes/raadhuis/dist/images/icon_nl.svg" alt="Nederlands">
+								</a>
+							</li>
+																		</ul>
+		</nav>
+		<div class="mobile-menu">
+			<div class="menu-wrapper">
+				<ul class="primary">
+					<li><a href="https://www.ecomare.nl/en/">Home</a></li>
+																		<li><a href="https://www.ecomare.nl/en/visit-ecomare-on-texel/">Visit</a></li>
+													<li><a href="https://www.ecomare.nl/en/discover-ecomare-on-texel/">Discover</a></li>
+													<li><a href="https://www.ecomare.nl/en/immerse/">Immerse</a></li>
+													<li><a href="https://www.ecomare.nl/en/support-ecomare/">Support us</a></li>
+																<li>
+													<a href="https://www.ecomare.nl/en/porpoise-or-seal-needing-help/">Porpoise, seal or bird needing help?</a>
+											</li>
+					<li><a href="https://www.ecomare.nl/en/visit-ecomare-on-texel/buy-your-tickets/">Tickets</a></li>
+				</ul>
+				<ul class="secondary">
+																		<li><a href="https://www.ecomare.nl/en/visit-ecomare-on-texel/guided-tours-ecomare/">Guided tours</a></li>
+													<li><a href="https://www.ecomare.nl/en/visit-ecomare-on-texel/programs-for-schools/">Schools</a></li>
+													<li><a href="https://www.ecomare.nl/en/contact/">Contact</a></li>
+															</ul>
+			</div>
+		</div>
+		<div class="menu-overlay"></div>
+
+
+		<div class="header-image" style="background-image: url('https://www.ecomare.nl/wp-content/themes/raadhuis/dist/images/header-blog-default.jpg');"></div>
+
+
+		<div class="lines">
+			<img src="https://www.ecomare.nl/wp-content/themes/raadhuis/dist/images/lines.svg" alt="Swoosh" width="" height="">
+		</div>
+
+		<div class="line-bg-wrapper">
+			<div class="line-bg">
+				<div class="row">
+					<div class="large-4 xlarge-3 columns">
+						&nbsp;
+					</div>
+					<div class="large-12 xlarge-13 columns  sidebar-background ">
+						&nbsp;
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="mobile-logo hide-for-large-up">
+			<a href="https://www.ecomare.nl/en/"><img src="https://www.ecomare.nl/wp-content/themes/raadhuis/dist/images/logo_ecomare_2020.svg" alt="Logo Ecomare"></a>
+		</div>
+	</header>
+
+<div class="content" id="readcontent">
+	<div class="row">
+
+<div class="large-4 xlarge-3 columns show-for-large-up">
+	<div class="sidebar-menu">
+		<ul>
+
+
+
+
+
+					</ul>
+	</div>
+</div>		<div class="large-12 xlarge-13 columns sidebar-background">
+			<div class="row">
+				<div class="large-16 xlarge-13 columns">
+					<div class="intro">
+						<div class="breadcrumb show-for-large-up">
+			<div class="breadcrumb"><a href="https://www.ecomare.nl/en/" rel="v:url" property="v:title">Home</a> <span class="separator"><i class="fa fa-angle-right"></i></span><span typeof="v:Breadcrumb"><a rel="v:url" property="v:title" href="https://www.ecomare.nl/en/immerse/">Immerse</a></span> <span class="separator"><i class="fa fa-angle-right"></i></span><span typeof="v:Breadcrumb"><a rel="v:url" property="v:title" href="https://www.ecomare.nl/en/immerse/reading-material/">Reading material</a></span> <span class="separator"><i class="fa fa-angle-right"></i></span><span class="current">North Sea</span></div><!-- .breadcrumbs -->	</div>						<h1>North Sea</h1>
+						<div class="intro-content"><p><strong>The North Sea is the sea between Norway, Scotland, England, France, Belgium, the Netherlands, Germany and Denmark. The northern boundary is formed by an imaginary line between the Scottish Shetland and Orkney Islands and the Norwegian mainland. The lower boundary of the North Sea is the line between Calais in France and Dover in England. The North Sea is a rich nature area, but also very important for the fisheries, shipping and the energy sector.</strong></p>
+<p><img fetchpriority="high" decoding="async" class="alignnone size-full wp-image-10355" src="https://www.ecomare.nl/wp-content/uploads/2019/05/strand-54-sw.jpg" alt="Noordzee vanaf het strand" width="840" height="525" srcset="https://www.ecomare.nl/wp-content/uploads/2019/05/strand-54-sw.jpg 840w, https://www.ecomare.nl/wp-content/uploads/2019/05/strand-54-sw-360x225.jpg 360w, https://www.ecomare.nl/wp-content/uploads/2019/05/strand-54-sw-768x480.jpg 768w, https://www.ecomare.nl/wp-content/uploads/2019/05/strand-54-sw-640x400.jpg 640w" sizes="(max-width: 840px) 100vw, 840px" /></p>
+<h2>Transection of the North Sea</h2>
+<p><img decoding="async" class="alignnone size-full wp-image-10331" src="https://www.ecomare.nl/wp-content/uploads/2019/05/doorsnede-noordzee-EN.jpg" alt="transection of the North Sea" width="840" height="386" srcset="https://www.ecomare.nl/wp-content/uploads/2019/05/doorsnede-noordzee-EN.jpg 840w, https://www.ecomare.nl/wp-content/uploads/2019/05/doorsnede-noordzee-EN-360x165.jpg 360w, https://www.ecomare.nl/wp-content/uploads/2019/05/doorsnede-noordzee-EN-768x353.jpg 768w, https://www.ecomare.nl/wp-content/uploads/2019/05/doorsnede-noordzee-EN-640x294.jpg 640w" sizes="(max-width: 840px) 100vw, 840px" /></p>
+<p>The North Sea grows gradually deeper in a northwesterly direction. The depth of the water distinguishes the southern, central and northern North Sea. The section south of Dogger Bank is no deeper than 50 meters at most places and belongs to the southern part. The North Sea north of this large shallow area down to a depth of 100 meters belongs to the central section. And the more northerly lying region with depths up to 200 meters is called the northern North Sea. The Norwegian Trench and the Skagerrak form the fourth section of the North Sea.</p>
+<p><img decoding="async" class="alignnone size-full wp-image-10349" src="https://www.ecomare.nl/wp-content/uploads/2019/05/kaart-noordzee-360-EN.jpg" alt="Map of the North Sea" width="360" height="480" /></p>
+<h2>Supply of water for the North Sea</h2>
+<p>The North Sea is supplied with water via several different sources. Every year, 5000 cubic kilometres of water from the Atlantic Ocean flows via the English Channel between England and France into the North Sea. At least 50,000 km2 ocean water enters via the northern entrance by the Shetland Islands. The Baltic Sea delivers 500 km2 of brackish water yearly and the various rivers contribute 300 km2 of fresh water. All the water in the North Sea is refreshed once every two years. Precipitation and evaporation keep each other in balance: 500 millimeter per year evaporates and approximately the same amount is precipitates.</p>
+<p><img decoding="async" class="alignnone size-full wp-image-10337" src="https://www.ecomare.nl/wp-content/uploads/2019/05/fitis-paal-12-noordzee-05-sd.jpg" alt="" width="840" height="525" srcset="https://www.ecomare.nl/wp-content/uploads/2019/05/fitis-paal-12-noordzee-05-sd.jpg 840w, https://www.ecomare.nl/wp-content/uploads/2019/05/fitis-paal-12-noordzee-05-sd-360x225.jpg 360w, https://www.ecomare.nl/wp-content/uploads/2019/05/fitis-paal-12-noordzee-05-sd-768x480.jpg 768w, https://www.ecomare.nl/wp-content/uploads/2019/05/fitis-paal-12-noordzee-05-sd-640x400.jpg 640w" sizes="(max-width: 840px) 100vw, 840px" /></p>
+<h2>North Sea, coastal sea</h2>
+<p>The North Sea, just like most coastal seas, is particularly rich in nutrients. These are transported by the rivers from the land. In addition, due to its shallowness, sunlight can penetrate to the bottom almost everywhere. This allows for planktonic plants to live in large abundance in the North Sea. This overabundance on plant materials provides sufficient food for maintaining the many types of organisms in the North Sea. The North Sea also has many coastal areas which are even richer in nutrients; the best example of this is the Wadden Sea.</p>
+<p><img decoding="async" class="alignnone wp-image-10340 size-full" src="https://www.ecomare.nl/wp-content/uploads/2019/05/fitis-noorderhaaks-luchtopname-sd_03.jpg" alt="" width="840" height="525" srcset="https://www.ecomare.nl/wp-content/uploads/2019/05/fitis-noorderhaaks-luchtopname-sd_03.jpg 840w, https://www.ecomare.nl/wp-content/uploads/2019/05/fitis-noorderhaaks-luchtopname-sd_03-360x225.jpg 360w, https://www.ecomare.nl/wp-content/uploads/2019/05/fitis-noorderhaaks-luchtopname-sd_03-768x480.jpg 768w, https://www.ecomare.nl/wp-content/uploads/2019/05/fitis-noorderhaaks-luchtopname-sd_03-640x400.jpg 640w" sizes="(max-width: 840px) 100vw, 840px" /></p>
+<h2>Natural processes</h2>
+<p>The sea is alive. Due to the climate, the tides, the sea currents and the supply of water from the rivers, the sea is continually subject to changes. Life in the sea has adapted to this. The ecosystem of the North Sea is so complex that scientists still regularly run into puzzles: for example, the fish stocks remain unpredictable year after year.</p>
+<p><img decoding="async" class="alignnone size-full wp-image-10343" src="https://www.ecomare.nl/wp-content/uploads/2019/05/noordzee-golven-1750-ogb.jpg" alt="" width="840" height="525" srcset="https://www.ecomare.nl/wp-content/uploads/2019/05/noordzee-golven-1750-ogb.jpg 840w, https://www.ecomare.nl/wp-content/uploads/2019/05/noordzee-golven-1750-ogb-360x225.jpg 360w, https://www.ecomare.nl/wp-content/uploads/2019/05/noordzee-golven-1750-ogb-768x480.jpg 768w, https://www.ecomare.nl/wp-content/uploads/2019/05/noordzee-golven-1750-ogb-640x400.jpg 640w" sizes="(max-width: 840px) 100vw, 840px" /></p>
+</div>
+					</div>
+																				<div class="share-buttons">
+	<span>Share this page:</span>
+	<div class="social-media">
+		<ul>
+							<li>
+					<a class="facebook" href="https://facebook.com/sharer.php?u=" target="popup" onclick="window.open(this.href + encodeURIComponent(window.location.href), 'name', 'width=600, height=400'); return false;" title="Share this page: Facebook"></a>
+				</li>
+				<li>
+					<a class="x" href="https://twitter.com/share?url=" target="popup" onclick="window.open(this.href + encodeURIComponent(window.location.href), 'name', 'width=600, height=400'); return false;" title="Share this page: Twitter"></a>
+				</li>
+				<li>
+					<a class="email" href="mailto:?subject=I%20want%20to%20share%20this%20page%20from%20Ecomare%20with%20you:%20North Sea&amp;body=https://www.ecomare.nl/en/in-depth/reading-material/north-sea/" title="Share this page: E-mail"></a>
+				</li>
+					</ul>
+	</div>
+</div>				</div>
+				<div class="xlarge-3 columns">
+								<div class="sidebar-articles show-for-xlarge-up">
+												<div class="sidebar-article">
+						<h3 class="article-title">Discover the magic of the Wadden Sea</h3>
+						<div class="article-info"><p>Discover Wadden Sea World Heritage in this interactive exhibition. </p>
+</div>
+						<hr>
+						<a class="article-link" href="https://www.ecomare.nl/en/discover-ecomare-on-texel/expositions/wonderful-wad/">Read more</a>
+					</div>
+									</div>
+    									</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+<section class="section bekijk-ook">
+	<div class="row">
+		<div class="large-16 columns">
+			<h2>See also</h2>
+			<div class="articles">
+																									<div class="article 1421">
+										<a href="https://www.ecomare.nl/en/in-depth/reading-material/animals/whales-and-dolphins/">
+											<div class="article-image arrow-bottom">
+																									<img width="480" height="360" src="https://www.ecomare.nl/wp-content/uploads/2017/04/collage-walvissen-overzicht-eng-480x360.jpg" class="attachment-artikel size-artikel wp-post-image" alt="Collage of cetaceans in the North Sea" decoding="async" />																							</div>
+											<div class="article-description">
+												<h3 class="article-title">Whales</h3>
+												<hr>
+												<span class="article-link" href="https://www.ecomare.nl/en/in-depth/reading-material/animals/whales-and-dolphins/">Meer informatie</span>
+											</div>
+										</a>
+									</div>
+																													<div class="article 518">
+										<a href="https://www.ecomare.nl/en/discover-ecomare-on-texel/expositions/whale-hall/">
+											<div class="article-image arrow-bottom">
+																									<img width="480" height="360" src="https://www.ecomare.nl/wp-content/uploads/2019/07/Tentoonstelling-walviszaal-potvis-STM_Ecomare_StefanKrofft-2019-59-480x360.jpg" class="attachment-artikel size-artikel wp-post-image" alt="" decoding="async" />																							</div>
+											<div class="article-description">
+												<h3 class="article-title">Whale Hall: whales from the North Sea</h3>
+												<hr>
+												<span class="article-link" href="https://www.ecomare.nl/en/discover-ecomare-on-texel/expositions/whale-hall/">Meer informatie</span>
+											</div>
+										</a>
+									</div>
+																													<div class="article 2931">
+										<a href="https://www.ecomare.nl/en/?page_id=2931">
+											<div class="article-image arrow-bottom">
+																									<img width="480" height="360" src="https://www.ecomare.nl/wp-content/uploads/2022/06/foto-ELSA_8991-480x360.jpg" class="attachment-artikel size-artikel wp-post-image" alt="Zomervakantie bij Ecomare op Texel" decoding="async" />																							</div>
+											<div class="article-description">
+												<h3 class="article-title">Buy your tickets</h3>
+												<hr>
+												<span class="article-link" href="https://www.ecomare.nl/en/?page_id=2931">Meer informatie</span>
+											</div>
+										</a>
+									</div>
+																													<div class="article 2009">
+										<a href="https://www.ecomare.nl/en/in-depth/reading-material/animals/sea-fish/">
+											<div class="article-image arrow-bottom">
+																									<img width="480" height="360" src="https://www.ecomare.nl/wp-content/uploads/2017/04/steenbolk-pw-480x360.jpg" class="attachment-artikel size-artikel wp-post-image" alt="Steenbolk" decoding="async" />																							</div>
+											<div class="article-description">
+												<h3 class="article-title">Sea fish</h3>
+												<hr>
+												<span class="article-link" href="https://www.ecomare.nl/en/in-depth/reading-material/animals/sea-fish/">Meer informatie</span>
+											</div>
+										</a>
+									</div>
+																							</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+
+<section class="section nieuwsbrief lightblue-bg lazy" data-bg="url(https://www.ecomare.nl/wp-content/themes/raadhuis/dist/images/nieuwsbrief.jpg)">
+	<div class="row">
+		<div class="large-9 xlarge-10 column left">
+			<h1 class="white-text">Subscribe to our (Dutch) newsletter</h1>
+
+                <div class='gf_browser_chrome gform_wrapper gravity-theme gform-theme--no-framework' data-form-theme='gravity-theme' data-form-index='0' id='gform_wrapper_54' ><div id='gf_54' class='gform_anchor' tabindex='-1'></div><form method='post' enctype='multipart/form-data' target='gform_ajax_frame_54' id='gform_54'  action='/en/in-depth/reading-material/north-sea/#gf_54' data-formid='54' novalidate><div class='gf_invisible ginput_recaptchav3' data-sitekey='6Le2n8cqAAAAAB-Mxn8KkFhEq_SYKLsq3kh1Gnxb' data-tabindex='1'><input id="input_4d1b8b6c1f0f7ee7fa611c06f2e6e685" class="gfield_recaptcha_response" type="hidden" name="input_4d1b8b6c1f0f7ee7fa611c06f2e6e685" value=""/></div>
+                        <div class='gform-body gform_body'><div id='gform_fields_54' class='gform_fields top_label form_sublabel_below description_below validation_below' data-column-layout='fill'><div id="field_54_2" class="gfield gfield--type-honeypot gform_validation_container field_sublabel_below gfield--has-description field_description_below field_validation_below gfield_visibility_visible"><label id='gfield_label_54_2' class='gfield_label gform-field-label' for='input_54_2'><span class='gform-field-label__text'>Phone</span></label><div class='ginput_container'><input name='input_2' id='input_54_2' type='text' value='' autocomplete='new-password'/></div><div class='gfield_description' id='gfield_description_54_2'>This field is for validation purposes and should be left unchanged.</div></div><div id="field_54_1" class="gfield gfield--type-email gfield--input-type-email gfield_contains_required field_sublabel_below gfield--no-description field_description_below hidden_label field_validation_below gfield_visibility_visible" data-group-id="7fd0fc9d" data-field-span="12"><label id='gfield_label_54_1' class='gfield_label gform-field-label' for='input_54_1'><span class='gform-field-label__text'>Mail Address</span><span class="gfield_required"><span class="gfield_required gfield_required_text">(Required)</span></span></label><div class='ginput_container ginput_container_email'>
+                            <input name='input_1' id='input_54_1' type='email' value='' class='large' tabindex='2'  placeholder='Your mail address' aria-required="true" aria-invalid="false"  />
+                        </div></div></div></div><div class='gform-footer gform_footer top_label'> <button type='submit' id='gform_submit_button_54' class='gform_button button' onclick='gform.submission.handleButtonClick(this);' data-submission-type='submit' tabindex='3'>Subscribe</button> <input type='hidden' name='gform_ajax' value='form_id=54&amp;title=&amp;description=&amp;tabindex=1&amp;theme=gravity-theme&amp;hash=ff13eba53b61d7bf95afd7832ee21a4f' />
+            <input type='hidden' class='gform_hidden' name='gform_submission_method' data-js='gform_submission_method_54' value='iframe' />
+            <input type='hidden' class='gform_hidden' name='gform_theme' data-js='gform_theme_54' id='gform_theme_54' value='gravity-theme' />
+            <input type='hidden' class='gform_hidden' name='gform_style_settings' data-js='gform_style_settings_54' id='gform_style_settings_54' value='' />
+            <input type='hidden' class='gform_hidden' name='is_submit_54' value='1' />
+            <input type='hidden' class='gform_hidden' name='gform_submit' value='54' />
+
+            <input type='hidden' class='gform_hidden' name='gform_currency' data-currency='EUR' value='lMMvwDpWSr3gRjJVF3zP5YsxKBdniArOkqRuacwPma2HLHvt150mrYcJbZpD1AeQaX+tpzeu0N2JSLxDlsgyJ3hkG4jQFotNX1MbauTXfU8HwuE=' />
+            <input type='hidden' class='gform_hidden' name='gform_unique_id' value='' />
+            <input type='hidden' class='gform_hidden' name='state_54' value='WyJ7XCJnZm9ybV9zdWJtaXNzaW9uX21ldGhvZFwiOltcImU5NDg5NjE5OThkNDA3ZTJmYTQxNzU5MjY5YzhiMGYzZDllMDZmZjA4OGVhY2RmZTU2MmFiYmIzZDY4ZDdjM2RcIixcImEwNWI1MDU1NDgzMDYzMzViNzBlODUyNjVlZDUyYjA0OGJmNjM0NGM0MjdlZWZkNjYxNDA5ZTNhNjk2Yzk3ZmNcIixcImZjN2VlODU3Yzg1MTE1ZDgzODFkNDg4YzU1YmQ5OGRlNGU4OTk2NDllZTRjN2Y2ZTg4ZmRlMzg4MDA4MDljNGJcIl0sXCJnZm9ybV90aGVtZVwiOlwiZWNkNjc2OTgwYTY4YmQwMzYyNjdjOGE4MGU2OWJhY2I0MGQ0YmFiZGRjNGQwNDM1M2IzNWQ5ODM2ZmNmMDViM1wiLFwiZ2Zvcm1fc3R5bGVfc2V0dGluZ3NcIjpcIjU3MTUwMjU2NTQzYTY2ZWMxMGY4YWExYTNmZmQyMDFhMDcyNTIwYjRmMWFjOGJiYWRiZTQzMDViOTZhOTkzMTNcIixcImZvcm1faWRcIjpcIjE4ZGI0OTZkMDI1MDNkNDE3MDM4ZTk3MThkNWYxN2Y2NTVjZDk1NTQ0YjkxMzliMDM3NmVmNzNkY2Q3Mzg4ZTdcIixcInVybFwiOlwiNzg0OWU0NzI5MDNkZWQyYjA0ZjJjYjNhYmQ5MGZkZDRlZGE1MmRmNzZlMDhmNGZmZmExMmFlNWRiMDMxZTE1M1wiLFwic3RhdGVfdGltZXN0YW1wXCI6XCI2ZWJjMTQwYjJmYWU1N2NiMDllYjFjYmFiNzk3Y2RlMWFlNmI0MmM0OThhNGJjYzhiOTFiNjU1MTIwOTI0OGQ1XCJ9IiwiNjRkMDI1OGQxODYzN2M2YzdhMDM3NDZhMDhlNjUxNWQyNGU5MThlMGQ1ZjRiMjcyNmUzZDI3MzUzYjdmMDgwNyIsMTc5NTk4MTc4OV0=' />
+            <input type='hidden' autocomplete='off' class='gform_hidden' name='gform_target_page_number_54' id='gform_target_page_number_54' value='0' />
+            <input type='hidden' autocomplete='off' class='gform_hidden' name='gform_source_page_number_54' id='gform_source_page_number_54' value='1' />
+            <input type='hidden' name='gform_field_values' value='' />
+
+        </div>
+                        </form>
+                        </div>
+		                <iframe style='display:none;width:0px;height:0px;' src='about:blank' name='gform_ajax_frame_54' id='gform_ajax_frame_54' title='This iframe contains the logic required to handle Ajax powered Gravity Forms.'></iframe>
+		                <script>
+gform.initializeOnLoaded( function() {jQuery('#gform_ajax_frame_54').on('load',function(){var contents = jQuery(this).contents().find('*').html();var is_postback = contents.indexOf('GF_AJAX_POSTBACK') >= 0;if(!is_postback){return;}var form_content = jQuery(this).contents().find('#gform_wrapper_54');var is_confirmation = jQuery(this).contents().find('#gform_confirmation_wrapper_54').length > 0;var is_redirect = contents.indexOf('gformRedirect(){') >= 0;var is_form = form_content.length > 0 && ! is_redirect && ! is_confirmation;var mt = parseInt(jQuery('html').css('margin-top'), 10) + parseInt(jQuery('body').css('margin-top'), 10) + 100;if(is_redirect){jQuery('#gform_54').append(contents);if(window['gformRedirect']) {gformRedirect();}return;}if(is_form){jQuery('#gform_wrapper_54').html(form_content.html());if(form_content.hasClass('gform_validation_error')){jQuery('#gform_wrapper_54').addClass('gform_validation_error');} else {jQuery('#gform_wrapper_54').removeClass('gform_validation_error');}setTimeout( function() { /* delay the scroll by 50 milliseconds to fix a bug in chrome */ jQuery(document).scrollTop(jQuery('#gform_wrapper_54').offset().top - mt); }, 50 );var current_page = jQuery('#gform_source_page_number_54').val();jQuery(document).trigger('gform_page_loaded', [54, current_page]);window['gf_submitting_54'] = false;}else{var confirmation_content = jQuery(this).contents().find('.GF_AJAX_POSTBACK').html();if(!confirmation_content){confirmation_content = contents;}jQuery('#gform_wrapper_54').replaceWith(confirmation_content);jQuery(document).scrollTop(jQuery('#gf_54').offset().top - mt);jQuery(document).trigger('gform_confirmation_loaded', [54]);if(window.gform && gform.pagination && gform.pagination.removePageQueryArg){gform.pagination.removePageQueryArg(54);}window['gf_submitting_54'] = false;wp.a11y.speak(jQuery('#gform_confirmation_message_54').text());}jQuery(document).trigger("gform_pre_post_render", [{ formId: "54", currentPage: "current_page", abort: function() { this.preventDefault(); } }]);        if (event && event.defaultPrevented) {                return;        }        const gformWrapperDiv = document.getElementById( "gform_wrapper_54" );        if ( gformWrapperDiv ) {            const visibilitySpan = document.createElement( "span" );            visibilitySpan.id = "gform_visibility_test_54";            gformWrapperDiv.insertAdjacentElement( "afterend", visibilitySpan );        }        const visibilityTestDiv = document.getElementById( "gform_visibility_test_54" );        let postRenderFired = false;        function triggerPostRender() {            if ( postRenderFired ) {                return;            }            postRenderFired = true;            gform.core.triggerPostRenderEvents( 54, current_page );            if ( visibilityTestDiv ) {                visibilityTestDiv.parentNode.removeChild( visibilityTestDiv );            }        }        function debounce( func, wait, immediate ) {            var timeout;            return function() {                var context = this, args = arguments;                var later = function() {                    timeout = null;                    if ( !immediate ) func.apply( context, args );                };                var callNow = immediate && !timeout;                clearTimeout( timeout );                timeout = setTimeout( later, wait );                if ( callNow ) func.apply( context, args );            };        }        const debouncedTriggerPostRender = debounce( function() {            triggerPostRender();        }, 200 );        if ( visibilityTestDiv && visibilityTestDiv.offsetParent === null ) {            const observer = new MutationObserver( ( mutations ) => {                mutations.forEach( ( mutation ) => {                    if ( mutation.type === 'attributes' && visibilityTestDiv.offsetParent !== null ) {                        debouncedTriggerPostRender();                        observer.disconnect();                    }                });            });            observer.observe( document.body, {                attributes: true,                childList: false,                subtree: true,                attributeFilter: [ 'style', 'class' ],            });        } else {            triggerPostRender();        }    } );} );
+</script>
+						<br />
+			<br /><br />
+			<h1 class="white-text">Follow us</h1>
+
+			<div class="social-media">
+				<ul>
+										<li><a href="http://www.twitter.com/EcomareTexel" class="twitter" target="_blank"></a></li>
+					<li><a href="http://www.facebook.com/beheerder.ecomaretexel/" class="facebook" target="_blank"></a></li>
+					<li><a href="http://www.youtube.com/user/ecomaretexel" class="youtube" target="_blank"></a></li>
+					<li><a href="https://www.instagram.com/ecomaretexel/" class="instagram" target="_blank"></a></li>
+									</ul>
+			</div>
+		</div>
+
+	</div>
+</section><section class="section fotowall verylightblue-bg">
+    <div class="row">
+        <div class="large-16 column">
+            <h1>Share your experience with #EcomareTexel</h1>
+        </div>
+    </div>
+    <div class="row fluid">
+                    <ul class="fotowall-images small-block-grid-2 medium-block-grid-3 large-block-grid-6">
+                                                            <li>
+                            <img src="https://www.ecomare.nl/wp-content/uploads/2018/04/fotowall-kinderen-publiek-zeehond-02-tj-350x350.jpg" alt="" />
+                        </li>
+                                                                                <li>
+                            <img src="https://www.ecomare.nl/wp-content/uploads/2018/04/fotowall-grijze-zeehonden-droog-05-sw-350x350.jpg" alt="" />
+                        </li>
+                                                                                <li>
+                            <img src="https://www.ecomare.nl/wp-content/uploads/2018/04/fotowall-zeeaquarium2015-kinderen-23-mbf-350x350.jpg" alt="" />
+                        </li>
+                                                                                <li>
+                            <img src="https://www.ecomare.nl/wp-content/uploads/2018/04/fotowall-jan-van-gent-mp-8-350x350.jpg" alt="" />
+                        </li>
+                                                                                <li>
+                            <img src="https://www.ecomare.nl/wp-content/uploads/2018/04/fotowall-Foto-Marieke-IMG_20170417_160708-350x350.jpg" alt="" />
+                        </li>
+                                                                                <li>
+                            <img src="https://www.ecomare.nl/wp-content/uploads/2018/04/fotowall-gewone-zeehond-2010-10sw-350x350.jpg" alt="" />
+                        </li>
+                                                                                <li>
+                            <img src="https://www.ecomare.nl/wp-content/uploads/2018/04/fotowall-kinderen-bij-Ecomare-zeeaquarium-1-350x350.jpg" alt="" />
+                        </li>
+                                                                                <li>
+                            <img src="https://www.ecomare.nl/wp-content/uploads/2018/04/fotowall-zeekoet-vogelopvang-003-sd-350x350.jpg" alt="" />
+                        </li>
+                                                                                <li>
+                            <img src="https://www.ecomare.nl/wp-content/uploads/2018/04/fotowall-a-eigen-archief-Marieke-350x350.jpg" alt="" />
+                        </li>
+                                                                                <li>
+                            <img src="https://www.ecomare.nl/wp-content/uploads/2021/01/wonderlijk-wad-vierkant-350x350.jpg" alt="" />
+                        </li>
+                                                                                <li>
+                            <img src="https://www.ecomare.nl/wp-content/uploads/2021/01/Gin-in-spiegelbeeld-vierkant-350x350.jpg" alt="" />
+                        </li>
+                                                                                <li>
+                            <img src="https://www.ecomare.nl/wp-content/uploads/2025/03/Zeehonden-naar-zee-ws-350x350.jpg" alt="" />
+                        </li>
+                                                </ul>
+            </div>
+</section>
+	<footer class="footer">
+		<div class="lines">
+			<img src="https://www.ecomare.nl/wp-content/themes/raadhuis/dist/images/lines.svg" alt="Swoosh" width="" height="">
+		</div>
+
+		<div class="white-bg">
+			<div class="row">
+				<div class="large-8 right column">
+					<a href="">
+						<img id="footer-logo" src="https://www.ecomare.nl/wp-content/themes/raadhuis/dist/images/logo_ecomare_2020_footer.svg" alt="Logo Ecomare" width="" height="">
+					</a>
+				</div>
+			</div>
+		</div>
+		<div class="sand-bg">
+			<div class="row">
+				<div class="small-8 large-one-fifth columns">
+					<div class="link-items">
+						<ul>
+																															<li><a href="https://www.ecomare.nl/en/support-ecomare/">Support Ecomare</a></li>
+																	<li><a href="https://www.ecomare.nl/en/visit-ecomare-on-texel/buy-your-tickets/">Buy your ticket</a></li>
+																	<li><a href="https://www.ecomare.nl/en/visit-ecomare-on-texel/guided-tours-ecomare/">Guided tours</a></li>
+																					</ul>
+					</div>
+				</div>
+				<div class="small-8 large-one-fifth columns">
+					<div class="link-items">
+						<ul>
+																															<li><a href="https://www.ecomare.nl/en/visit-ecomare-on-texel/">Visit Ecomare on Texel</a></li>
+																	<li><a href="https://www.ecomare.nl/en/opening-hours/">Opening hours</a></li>
+																	<li><a href="https://www.ecomare.nl/en/visit-ecomare-on-texel/practical-information/">Practical information</a></li>
+																					</ul>
+					</div>
+				</div>
+				<div class="small-8 large-one-fifth columns">
+					<div class="link-items">
+						<ul>
+																															<li><a href="https://www.ecomare.nl/en/pers/">Press</a></li>
+																	<li><a href="https://www.ecomare.nl/en/visit-ecomare-on-texel/groups-and-companies/">Groups and companies</a></li>
+																	<li><a href="https://www.ecomare.nl/en/visit-ecomare-on-texel/programs-for-schools/">Programs for schools</a></li>
+																					</ul>
+					</div>
+				</div>
+				<div class="small-8 large-one-fifth columns">
+					<div class="link-items">
+						<ul>
+																															<li><a href="https://www.ecomare.nl/en/jobs/">Jobs</a></li>
+																	<li><a href="https://www.ecomare.nl/en/contact/">Contact</a></li>
+																	<li><a href="https://www.ecomare.nl/en/about-ecomare/complaints/">Complaints</a></li>
+																					</ul>
+					</div>
+				</div>
+				<div class="small-8 large-one-fifth columns">
+					<div class="link-items">
+						<ul>
+																															<li><a href="https://www.ecomare.nl/en/about-ecomare/">About Ecomare</a></li>
+																	<li><a href="https://www.ecomare.nl/en/information-about-cookies-dutch/">Information about cookies</a></li>
+																	<li><a href="https://www.ecomare.nl/en/privacy-statement/">Privacy statement</a></li>
+																					</ul>
+					</div>
+				</div>
+			</div>
+
+			<div class="row">
+				<div class="large-10 large-push-3 columns">
+					<div class="logos">
+						<ul>
+							<li><a href="https://www.belastingdienst.nl/wps/wcm/connect/nl/aftrek-en-kortingen/content/anbi-status-controleren" title="ANBI" target="_blank"><img src="https://www.ecomare.nl/wp-content/themes/raadhuis/dist/images/logo_anbi.jpg" alt="Logo ANBI"></a></li>
+							<li><a href="https://www.cbf.nl/organisatie/texels-museum" title="CBF" target="_blank"><img src="https://www.ecomare.nl/wp-content/themes/raadhuis/dist/images/logo_cbf.png" alt="Logo CBF"></a></li>
+							<li><a href="https://www.duurzaam-gastvrij.nl/deelnemer/ecomare" title="Duurzaam gastvrij" target="_blank"><img src="https://www.ecomare.nl/wp-content/themes/raadhuis/dist/images/logo-duurzaam-gastvrij.jpg" alt="Logo duurzaam gastvrij"></a></li>
+							<li><a href="http://www.waddensea-worldheritage.org/nl" title="Waddenzee Erfgoed" target="_blank"><img src="https://www.ecomare.nl/wp-content/themes/raadhuis/dist/images/logo_waddenzee.jpg" alt="Logo Waddenzee Erfgoed"></a></li>
+						</ul>
+					</div>
+				</div>
+
+			</div>
+
+			<div class="row">
+				<div class="large-16 columns text-center">
+					<div class="share-buttons">
+	<span>Share this page:</span>
+	<div class="social-media">
+		<ul>
+							<li>
+					<a class="facebook" href="https://facebook.com/sharer.php?u=" target="popup" onclick="window.open(this.href + encodeURIComponent(window.location.href), 'name', 'width=600, height=400'); return false;" title="Share this page: Facebook"></a>
+				</li>
+				<li>
+					<a class="x" href="https://twitter.com/share?url=" target="popup" onclick="window.open(this.href + encodeURIComponent(window.location.href), 'name', 'width=600, height=400'); return false;" title="Share this page: Twitter"></a>
+				</li>
+				<li>
+					<a class="email" href="mailto:?subject=I%20want%20to%20share%20this%20page%20from%20Ecomare%20with%20you:%20North Sea&amp;body=https://www.ecomare.nl/en/in-depth/reading-material/north-sea/" title="Share this page: E-mail"></a>
+				</li>
+					</ul>
+	</div>
+</div>				</div>
+			</div>
+		</div>
+		<div class="row">
+			<div class="large-16 columns">
+				<div class="copyright text-center">
+					<span class="year">&copy; 2026</span><span class="museum">Stichting <span class="black">Texels</span> Museum</span>
+					<a href="http://www.ecomare.nl" target="_blank" title="http://www.ecomare.nl">ecomare.nl</a>
+					<span class="separator"> | </span>
+					<a href="http://www.kaapskil.nl" target="_blank" title="http://www.kaapskil.nl">kaapskil.nl</a>
+					<span class="separator"> | </span>
+					<a href="http://www.vuurtorentexel.nl" target="_blank" title="http://www.vuurtorentexel.nl">vuurtorentexel.nl</a>
+					<span class="separator"> | </span>
+					<a href="http://www.oudheidkamertexel.nl" target="_blank" title="http://www.oudheidkamertexel.nl">oudheidkamertexel.nl</a>
+				</div>
+			</div>
+		</div>
+		<div class="row">
+			<div class="large-16 columns">
+				<div class="text-center">
+					<a href="https://www.raadhuis.com" target="_blank" title="https://www.raadhuis.com" class="made-by">Webdesign en realisatie 2020: RAADHUIS.com</a>
+				</div>
+			</div>
+		</div>
+	</footer>
+
+	<div id="modal_en" class="reveal-modal" data-reveal aria-hidden="true" role="dialog">
+		<p>Unfortunately, this page is not available in your language.</p>
+		<a class="button orange small close" aria-label="Close">Close</a>
+	</div>
+
+	<div id="modal_de" class="reveal-modal" data-reveal aria-hidden="true" role="dialog">
+		<p>Leider ist diese Seite nicht in Ihrer Sprache verf�gbar.</p>
+		<a class="button orange small close" aria-label="Close">Schlie�en</a>
+	</div>
+
+	<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/en/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/raadhuis/*","/en/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<script id="dlm-xhr-js-extra">
+var dlmXHRtranslations = {"error":"An error occurred while trying to download the file. Please try again.","not_found":"Download does not exist.","no_file_path":"No file path defined.","no_file_paths":"No file paths defined.","filetype":"Download is not allowed for this file type.","file_access_denied":"Access denied to this file.","access_denied":"Access denied. You do not have permission to download this file.","security_error":"Something is wrong with the file path.","file_not_found":"File not found."};
+//# sourceURL=dlm-xhr-js-extra
+</script>
+<script id="dlm-xhr-js-before">
+const dlmXHR = {"xhr_links":{"class":["download-link","download-button"]},"prevent_duplicates":true,"ajaxUrl":"https:\/\/www.ecomare.nl\/wp-admin\/admin-ajax.php","countExcluded":false}; dlmXHRinstance = {}; const dlmXHRGlobalLinks = "https://www.ecomare.nl/en/download/"; const dlmNonXHRGlobalLinks = []; dlmXHRgif = "https://www.ecomare.nl/wp-content/plugins/download-monitor/assets/images/dlm-spinner.svg"; const dlmXHRProgress = "1"; const dlmXHRInlineSpinner = true
+//# sourceURL=dlm-xhr-js-before
+</script>
+<script id="dlm-xhr-js" src="https://www.ecomare.nl/wp-content/plugins/download-monitor/assets/js/dlm-xhr.min.js?ver=5.3.10"></script>
+<script id="dlm-xhr-js-after">
+document.addEventListener("dlm-xhr-modal-data", function(event) { if ("undefined" !== typeof event.detail.headers["x-dlm-tc-required"]) { event.detail.data["action"] = "dlm_terms_conditions_modal"; event.detail.data["dlm_modal_response"] = "true"; }});
+document.addEventListener("dlm-xhr-modal-data", function(event) {if ("undefined" !== typeof event.detail.headers["x-dlm-members-locked"]) {event.detail.data["action"] = "dlm_members_conditions_modal";event.detail.data["dlm_modal_response"] = "true";event.detail.data["dlm_members_form_redirect"] = "https://www.ecomare.nl/en/in-depth/reading-material/north-sea/";}});
+//# sourceURL=dlm-xhr-js-after
+</script>
+<script id="s_req_Init-js" src="https://cdn-eu.readspeaker.com/script/15135/webReader/webReader.js?pids=wr"></script>
+<script id="gforms_recaptcha_recaptcha-js-extra">
+var gforms_recaptcha_recaptcha_strings = {"nonce":"0507d92ebe","disconnect":"Disconnecting","change_connection_type":"Resetting","spinner":"https://www.ecomare.nl/wp-content/plugins/gravityforms/images/spinner.svg","connection_type":"classic","disable_badge":"1","change_connection_type_title":"Change Connection Type","change_connection_type_message":"Changing the connection type will delete your current settings.  Do you want to proceed?","disconnect_title":"Disconnect","disconnect_message":"Disconnecting from reCAPTCHA will delete your current settings.  Do you want to proceed?","site_key":"6Le2n8cqAAAAAB-Mxn8KkFhEq_SYKLsq3kh1Gnxb"};
+//# sourceURL=gforms_recaptcha_recaptcha-js-extra
+</script>
+<script data-wp-strategy="defer" defer id="gforms_recaptcha_recaptcha-js" src="https://www.google.com/recaptcha/api.js?render=6Le2n8cqAAAAAB-Mxn8KkFhEq_SYKLsq3kh1Gnxb&#038;ver=2.2.3"></script>
+<script data-wp-strategy="defer" defer id="gforms_recaptcha_frontend-js" src="https://www.ecomare.nl/wp-content/plugins/gravityformsrecaptcha/js/frontend.min.js?ver=2.2.3"></script>
+<script id="wp-dom-ready-js" src="https://www.ecomare.nl/wp-includes/js/dist/dom-ready.min.js?ver=3fe927cab37bf38d6a23"></script>
+<script id="wp-hooks-js" src="https://www.ecomare.nl/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255"></script>
+<script id="wp-i18n-js" src="https://www.ecomare.nl/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216"></script>
+<script id="wp-i18n-js-after">
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+//# sourceURL=wp-i18n-js-after
+</script>
+<script id="wp-a11y-js" src="https://www.ecomare.nl/wp-includes/js/dist/a11y.min.js?ver=31c6cec5a4ff7aff483d"></script>
+<script id="gform_json-js" defer='defer' src="https://www.ecomare.nl/wp-content/plugins/gravityforms/js/jquery.json.min.js?ver=3.2.3.1"></script>
+<script id="gform_gravityforms-js-extra">
+var gform_i18n = {"datepicker":{"wdOffset":1,"helpTextShort":"Press F1 for help","helpText":"Press the arrow keys to navigate by day, PageUp and PageDown to navigate by month, Alt+PageUp and Alt+PageDown to navigate by year, or Escape to cancel.","openOnFocusHelpText":"Press Down arrow to browse the calendar, or Escape to close.","tooltipTxt":"Press Escape to cancel","disabledTxt":"Disabled","markedTxt":"Selected","prevTxt":"Previous","nextTxt":"Next","monthTxt":"Month","yearTxt":"Year","months":["January","February","March","April","May","June","July","August","September","October","November","December"],"days":[{"s":"S","l":"Sunday"},{"s":"M","l":"Monday"},{"s":"T","l":"Tuesday"},{"s":"W","l":"Wednesday"},{"s":"T","l":"Thursday"},{"s":"F","l":"Friday"},{"s":"S","l":"Saturday"}]}};
+var gf_legacy_multi = [];
+var gform_gravityforms = {"strings":{"invalid_file_extension":"This type of file is not allowed. Must be one of the following:","file_uploaded":"File uploaded","delete_file":"Delete this file","in_progress":"in progress","file_exceeds_limit":"File exceeds size limit","illegal_extension":"This type of file is not allowed.","max_reached":"Maximum number of files reached","unknown_error":"There was a problem while saving the file on the server","currently_uploading":"Please wait for the uploading to complete","cancel":"Cancel","cancel_upload":"Cancel this upload","cancelled":"Cancelled","error":"Error","message":"Message"},"vars":{"images_url":"https://www.ecomare.nl/wp-content/plugins/gravityforms/images"}};
+var gf_global = {"gf_currency_config":{"name":"Euro","symbol_left":"","symbol_right":"&#8364;","symbol_padding":" ","thousand_separator":".","decimal_separator":",","decimals":2,"code":"EUR"},"base_url":"https://www.ecomare.nl/wp-content/plugins/gravityforms","number_formats":[],"version_hash":"11717dd894b2e93111bf1d2879a09965","countries":{"AF":"Afghanistan","AX":"\u00c5land Islands","AL":"Albania","DZ":"Algeria","AS":"American Samoa","AD":"Andorra","AO":"Angola","AI":"Anguilla","AQ":"Antarctica","AG":"Antigua and Barbuda","AR":"Argentina","AM":"Armenia","AW":"Aruba","AU":"Australia","AT":"Austria","AZ":"Azerbaijan","BS":"Bahamas","BH":"Bahrain","BD":"Bangladesh","BB":"Barbados","BY":"Belarus","BE":"Belgium","BZ":"Belize","BJ":"Benin","BM":"Bermuda","BT":"Bhutan","BO":"Bolivia","BQ":"Bonaire, Sint Eustatius and Saba","BA":"Bosnia and Herzegovina","BW":"Botswana","BV":"Bouvet Island","BR":"Brazil","IO":"British Indian Ocean Territory","BN":"Brunei Darussalam","BG":"Bulgaria","BF":"Burkina Faso","BI":"Burundi","CV":"Cabo Verde","KH":"Cambodia","CM":"Cameroon","CA":"Canada","KY":"Cayman Islands","CF":"Central African Republic","TD":"Chad","CL":"Chile","CN":"China","CX":"Christmas Island","CC":"Cocos Islands","CO":"Colombia","KM":"Comoros","CD":"Congo, Democratic Republic of the","CG":"Congo","CK":"Cook Islands","CR":"Costa Rica","CI":"C\u00f4te d'Ivoire","HR":"Croatia","CU":"Cuba","CW":"Cura\u00e7ao","CY":"Cyprus","CZ":"Czechia","DK":"Denmark","DJ":"Djibouti","DM":"Dominica","DO":"Dominican Republic","EC":"Ecuador","EG":"Egypt","SV":"El Salvador","GQ":"Equatorial Guinea","ER":"Eritrea","EE":"Estonia","SZ":"Eswatini","ET":"Ethiopia","FK":"Falkland Islands","FO":"Faroe Islands","FJ":"Fiji","FI":"Finland","FR":"France","GF":"French Guiana","PF":"French Polynesia","TF":"French Southern Territories","GA":"Gabon","GM":"Gambia","GE":"Georgia","DE":"Germany","GH":"Ghana","GI":"Gibraltar","GR":"Greece","GL":"Greenland","GD":"Grenada","GP":"Guadeloupe","GU":"Guam","GT":"Guatemala","GG":"Guernsey","GN":"Guinea","GW":"Guinea-Bissau","GY":"Guyana","HT":"Haiti","HM":"Heard Island and McDonald Islands","VA":"Holy See","HN":"Honduras","HK":"Hong Kong","HU":"Hungary","IS":"Iceland","IN":"India","ID":"Indonesia","IR":"Iran","IQ":"Iraq","IE":"Ireland","IM":"Isle of Man","IL":"Israel","IT":"Italy","JM":"Jamaica","JP":"Japan","JE":"Jersey","JO":"Jordan","KZ":"Kazakhstan","KE":"Kenya","KI":"Kiribati","KP":"Korea, Democratic People's Republic of","KR":"Korea, Republic of","KW":"Kuwait","KG":"Kyrgyzstan","LA":"Lao People's Democratic Republic","LV":"Latvia","LB":"Lebanon","LS":"Lesotho","LR":"Liberia","LY":"Libya","LI":"Liechtenstein","LT":"Lithuania","LU":"Luxembourg","MO":"Macao","MG":"Madagascar","MW":"Malawi","MY":"Malaysia","MV":"Maldives","ML":"Mali","MT":"Malta","MH":"Marshall Islands","MQ":"Martinique","MR":"Mauritania","MU":"Mauritius","YT":"Mayotte","MX":"Mexico","FM":"Micronesia","MD":"Moldova","MC":"Monaco","MN":"Mongolia","ME":"Montenegro","MS":"Montserrat","MA":"Morocco","MZ":"Mozambique","MM":"Myanmar","NA":"Namibia","NR":"Nauru","NP":"Nepal","NL":"Netherlands","NC":"New Caledonia","NZ":"New Zealand","NI":"Nicaragua","NE":"Niger","NG":"Nigeria","NU":"Niue","NF":"Norfolk Island","MK":"North Macedonia","MP":"Northern Mariana Islands","NO":"Norway","OM":"Oman","PK":"Pakistan","PW":"Palau","PS":"Palestine, State of","PA":"Panama","PG":"Papua New Guinea","PY":"Paraguay","PE":"Peru","PH":"Philippines","PN":"Pitcairn","PL":"Poland","PT":"Portugal","PR":"Puerto Rico","QA":"Qatar","RE":"R\u00e9union","RO":"Romania","RU":"Russian Federation","RW":"Rwanda","BL":"Saint Barth\u00e9lemy","SH":"Saint Helena, Ascension and Tristan da Cunha","KN":"Saint Kitts and Nevis","LC":"Saint Lucia","MF":"Saint Martin","PM":"Saint Pierre and Miquelon","VC":"Saint Vincent and the Grenadines","WS":"Samoa","SM":"San Marino","ST":"Sao Tome and Principe","SA":"Saudi Arabia","SN":"Senegal","RS":"Serbia","SC":"Seychelles","SL":"Sierra Leone","SG":"Singapore","SX":"Sint Maarten","SK":"Slovakia","SI":"Slovenia","SB":"Solomon Islands","SO":"Somalia","ZA":"South Africa","GS":"South Georgia and the South Sandwich Islands","SS":"South Sudan","ES":"Spain","LK":"Sri Lanka","SD":"Sudan","SR":"Suriname","SJ":"Svalbard and Jan Mayen","SE":"Sweden","CH":"Switzerland","SY":"Syria Arab Republic","TW":"Taiwan","TJ":"Tajikistan","TZ":"Tanzania, the United Republic of","TH":"Thailand","TL":"Timor-Leste","TG":"Togo","TK":"Tokelau","TO":"Tonga","TT":"Trinidad and Tobago","TN":"Tunisia","TR":"T\u00fcrkiye","TM":"Turkmenistan","TC":"Turks and Caicos Islands","TV":"Tuvalu","UG":"Uganda","UA":"Ukraine","AE":"United Arab Emirates","GB":"United Kingdom","US":"United States","UY":"Uruguay","UM":"US Minor Outlying Islands","UZ":"Uzbekistan","VU":"Vanuatu","VE":"Venezuela","VN":"Viet Nam","VG":"Virgin Islands, British","VI":"Virgin Islands, U.S.","WF":"Wallis and Futuna","EH":"Western Sahara","YE":"Yemen","ZM":"Zambia","ZW":"Zimbabwe"},"strings":{"newRowAdded":"New row added.","rowRemoved":"Row removed","formSaved":"The form has been saved.  The content contains the link to return and complete the form."}};
+//# sourceURL=gform_gravityforms-js-extra
+</script>
+<script id="gform_gravityforms-js" defer='defer' src="https://www.ecomare.nl/wp-content/plugins/gravityforms/js/gravityforms.min.js?ver=3.2.3.1"></script>
+<script id="gform_placeholder-js" defer='defer' src="https://www.ecomare.nl/wp-content/plugins/gravityforms/js/placeholders.jquery.min.js?ver=3.2.3.1"></script>
+<script id="gform_gravityforms_utils-js" defer='defer' src="https://www.ecomare.nl/wp-content/plugins/gravityforms/assets/js/dist/utils.min.js?ver=d7e103405223e60d2719f4c330fd11cf"></script>
+<script id="gform_gravityforms_theme_vendors-js" defer='defer' src="https://www.ecomare.nl/wp-content/plugins/gravityforms/assets/js/dist/vendor-theme.min.js?ver=ddae8d403393f0e5eaeedeb511ce46e0"></script>
+<script id="gform_gravityforms_theme-js-extra">
+var gform_theme_config = {"common":{"form":{"honeypot":{"version_hash":"11717dd894b2e93111bf1d2879a09965"},"ajax":{"ajaxurl":"https://www.ecomare.nl/wp-admin/admin-ajax.php","ajax_submission_nonce":"e21f313bbb","i18n":{"step_announcement":"Step %1$s of %2$s, %3$s","unknown_error":"There was an unknown error processing your request. Please try again.","error_403":"The request was blocked (403 error) for unknown security reasons. Remove any code-like text (scripts or DB queries) and try again."}}}},"fields":{"repeater":{"strings":{"item_added":"added.","item_removed":"removed.","renumbered":"and above renumbered.","max_items":"You have reached the maximum number of repeated items.","confirm_delete":"Are you sure you want to remove {label} {number}?"}}},"hmr_dev":"","public_path":"https://www.ecomare.nl/wp-content/plugins/gravityforms/assets/js/dist/","config_nonce":"ab3506e076"};
+//# sourceURL=gform_gravityforms_theme-js-extra
+</script>
+<script id="gform_gravityforms_theme-js" defer='defer' src="https://www.ecomare.nl/wp-content/plugins/gravityforms/assets/js/dist/scripts-theme.min.js?ver=a8d4a7930ad691a22b10c3831d089a1e"></script>
+<script id="iban_translate-js-extra">
+var iban_translate_strings = [];
+//# sourceURL=iban_translate-js-extra
+</script>
+<script id="iban_translate-js" src="https://www.ecomare.nl/wp-content/plugins/gf-iban-validator/assets/js/iban-translate.js?ver=1.2.5"></script>
+<script id="gform_mollie_vendor-js" defer='defer' src="https://js.mollie.com/v1/mollie.js?ver=1.8.2"></script>
+<script>
+gform.initializeOnLoaded( function() { jQuery(document).on('gform_post_render', function(event, formId, currentPage){if(formId == 54) {if(typeof Placeholders != 'undefined'){
+                        Placeholders.enable();
+                    }} } );jQuery(document).on('gform_post_conditional_logic', function(event, formId, fields, isInit){} ) } );
+</script>
+<script>
+gform.initializeOnLoaded( function() {jQuery(document).trigger("gform_pre_post_render", [{ formId: "54", currentPage: "1", abort: function() { this.preventDefault(); } }]);        if (event && event.defaultPrevented) {                return;        }        const gformWrapperDiv = document.getElementById( "gform_wrapper_54" );        if ( gformWrapperDiv ) {            const visibilitySpan = document.createElement( "span" );            visibilitySpan.id = "gform_visibility_test_54";            gformWrapperDiv.insertAdjacentElement( "afterend", visibilitySpan );        }        const visibilityTestDiv = document.getElementById( "gform_visibility_test_54" );        let postRenderFired = false;        function triggerPostRender() {            if ( postRenderFired ) {                return;            }            postRenderFired = true;            gform.core.triggerPostRenderEvents( 54, 1 );            if ( visibilityTestDiv ) {                visibilityTestDiv.parentNode.removeChild( visibilityTestDiv );            }        }        function debounce( func, wait, immediate ) {            var timeout;            return function() {                var context = this, args = arguments;                var later = function() {                    timeout = null;                    if ( !immediate ) func.apply( context, args );                };                var callNow = immediate && !timeout;                clearTimeout( timeout );                timeout = setTimeout( later, wait );                if ( callNow ) func.apply( context, args );            };        }        const debouncedTriggerPostRender = debounce( function() {            triggerPostRender();        }, 200 );        if ( visibilityTestDiv && visibilityTestDiv.offsetParent === null ) {            const observer = new MutationObserver( ( mutations ) => {                mutations.forEach( ( mutation ) => {                    if ( mutation.type === 'attributes' && visibilityTestDiv.offsetParent !== null ) {                        debouncedTriggerPostRender();                        observer.disconnect();                    }                });            });            observer.observe( document.body, {                attributes: true,                childList: false,                subtree: true,                attributeFilter: [ 'style', 'class' ],            });        } else {            triggerPostRender();        }    } );
+</script>
+
+	<script src="https://cdn.jsdelivr.net/npm/vanilla-lazyload@12.4.0/dist/lazyload.min.js"></script>
+
+	<script>
+		$(document).on('click', 'a[href^="#"]', function(event) {
+			event.preventDefault();
+			$('html, body').animate({
+				scrollTop: $($.attr(this, 'href')).offset().top + -120
+			}, 1000);
+		});
+	</script>
+
+	</body>
+
+	</html>

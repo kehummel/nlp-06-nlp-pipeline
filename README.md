@@ -208,6 +208,12 @@ For additional context about traditional NLP
 and modern language-model approaches,
 see [NLP Evolution](docs/nlp-evolution.md).
 
+## Personalization of Project
+
+Documentation of the personalization of the project can be found in the index.md document.
+
+[Index Document](/docs/index.md)
+
 ## CI/CD and GitHub Actions
 
 This project includes continuous integration and continuous deployment (CI/CD)

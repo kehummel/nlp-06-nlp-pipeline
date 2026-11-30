@@ -142,4 +142,60 @@ Bar Graph and Word Cloud in the Correct Folder
 
 ![Corrected location of pngs](images/folders.png)
 
+## Running D2:
+
+To run the pipeline, use the command:
+  uv run python -m nlp.pipeline_web_html_phase4
+
+It will run the files:
+
+- [pipeline_web_html_phase4.py](/src/nlp/pipeline_web_html_hummel.py)
+- [config.py](/src/nlp/config.py)
+- [stage01_extract.py](/src/nlp/stage01_extract.py)
+- [stage02_validate.py](/src/nlp/stage02_validate.py)
+- [stage03_transform.py](/src/nlp/stage03_transform.py)
+- [stage04_analyze_phase4.py](/src/nlp/stage04_analyze_phase4.py)
+- [stage05_load.py](/src/nlp/stage05_load.py)
+
 # Part D3: Custom Application
+
+I originally wanted to find a website besides arxiv to use for the custom application. I spent a very long time trying to find one. When I did finally find a website that didn't give me a 403 error and that I could successfully validate the data, I started to look at transforming it. I realized that there was no way I would finish in time. So I decided to switch the website again and go back to arxiv.
+
+I decided to focus on the difference of the data before and after stop-word removal. I ran the transform and analyze stages twice, once with the stop words still included and once with the stop words removed.
+
+## Basic Data Before Stop-Word Removal
+
+![Basic Data Info](/docs/images/data_basics.png)
+
+![Top Ten With](/docs/images/D3_with_top_tokens.png)
+
+![Word Cloud With](/docs/images/D3_with_wordcloud.png)
+
+## Data After Stop Word Removal
+
+![After Basic Data](/docs/images/data_basics_after.png)
+
+![Top Ten After](/docs/images/D3_without_top_tokens.png)
+
+![Word Cloud After](/docs/images/D3_without_wordcloud.png)
+
+After removing the stop words, there were fewer tokens as was to be expected. The type token ratio increased with the removal of the stop words, from 64% up to 76%.
+
+In the initial run, the top three words were "a", "the", & "and". These words do not provide any context or meaning towards the abstract so it makes sense to remove them. The top 10 words after the removal of the stop words provide much more context for the meaning of the abstract.
+
+## Running D3:
+
+To run the pipeline, use the command:
+  uv run python -m nlp.pipeline_web_html_d3
+
+It will run the files:
+
+- [pipeline_web_html_d3.py](/src/nlp/pipeline_web_html_d3.py)
+- [config_d3.py](/src/nlp/config_d3.py)
+- [stage01_extract.py](/src/nlp/stage01_extract.py)
+- [stage02_validate.py](/src/nlp/stage02_validate.py)
+- [stage03_transform_d3.py](/src/nlp/stage03_transform_d3.py)
+- [stage04_analyze_d3.py](/src/nlp/stage04_analyze_d3.py)
+- [stage03b_transform_d3.py](/src/nlp/stage03b_transform_d3.py)
+- [stage04b_analyze_d3.py](/src/nlp/stage04b_analyze_d3.py)
+- [stage05_load.py](/src/nlp/stage05_load.py)
